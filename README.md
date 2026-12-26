@@ -51,6 +51,7 @@
 - `README.md`（或 `README.txt`）：功能、安装、配置、注意事项
 - `Scripts/`（Lua mod）：mod 源码，同时也是运行时加载的内容
 - `source/`：构建 / 生成 / 打包脚本（部分需要本地解包的游戏数据才能重跑，仅作开源参考）
+- `NEXUS_DESCRIPTION.md`：中英双语说明（Short Description / Description / Credits / Permissions），可直接复制到 Nexus Mods 页面
 - `enabled.txt`：UE4SS mod 启用标记
 - `QuestRadarOverlay.exe` / `ChestRadarOverlay.exe`：悬浮窗程序（源码在对应 `source/`）
 - `TeamSkillsViewer/source/`：`team_skills.py` 等源码
