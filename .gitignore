@@ -1,0 +1,19 @@
+# Runtime outputs / local player state
+*.log
+**/quest_radar.txt
+**/quest_radar.txt.debug
+**/radar.txt
+**/quick_save_state.txt
+**/free_consult_log.txt
+**/mjsz_courier.log
+**/mjsz_courier.txt
+
+# Python
+__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

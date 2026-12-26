@@ -1,0 +1,39 @@
+TeamSkillsViewer — Usage License / Terms (v1.0.0)
+=================================================
+
+Copyright (c) 2026 elongou. All rights reserved by the author.
+
+Author: elongou
+This is a FREE fan-made tool. NOT FOR SALE. Selling, paywalling, or reselling
+copies of this tool is strictly prohibited.
+
+1. Personal use / Free notice
+   This tool is free for personal, non-commercial use. If you paid for it, you
+   were scammed by a reseller; request a refund and report the seller.
+
+2. Sharing
+   You may share the original, unmodified ZIP package or link to the official mod page.
+   Do not sell it, put it behind a paywall, or bundle it into a paid product.
+   Do not remove the author credit (elongou) or the free/not-for-sale notice.
+
+3. Modification / redistribution
+   Do not redistribute modified builds under the same name without permission from
+   the author. Do not claim the tool as your own work.
+
+4. No warranty
+   This tool is provided "AS IS", without warranty of any kind. The author is not
+   responsible for save loss, corrupted saves, game issues, or any other damage
+   resulting from use of this tool. Back up your saves and use at your own risk.
+
+5. Game rights
+   Wandering Sword and its assets, names, and related intellectual property belong to
+   their respective owners. This is an unofficial, fan-made utility and is not endorsed
+   by or affiliated with the game's developer or publisher.
+
+6. Privacy
+   The tool runs offline and does not collect, transmit, or upload personal data.
+
+7. Save backups
+   The tool creates automatic backups in:
+   %LOCALAPPDATA%\Wandering_Sword\Saved\TeamSkillsBackups\
+   You are responsible for keeping your own additional backups if desired.

@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.pak binary
+*.exe binary
+*.png binary
+*.ico binary
+*.zip binary

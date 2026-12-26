@@ -1,0 +1,18 @@
+TeamSkillsViewer - Changelog
+============================
+
+v1.0.0 (2026-12-26)
+- Initial public release by elongou. Free fan-made tool; not for sale.
+- Added bundled AGENT folder: TeamSkillsCLI.exe, AGENT_使用说明.md and AGENT_PROMPT.txt
+  for AI-agent-assisted, save-based loadout generation.
+- Added author credit and free/not-for-sale notice to the UI.
+- Added startup free/not-for-sale declaration dialog and an About / Notice button.
+- Exported plan JSON now embeds author, license, and free-notice metadata.
+- Lists active and recruited characters from the local save.
+- Displays learned skills in 6 categories with 4 configurable slots each.
+- Supports separate weapon-family loadouts for multi-weapon characters.
+- JSON loadout import/export, per-character selection, validation and warnings.
+- One-click local plan apply.
+- Automatic save backup and read-back verification after writing.
+- Refuses to write while the game is running.
+- Compact 1020x680 layout with character sidebar and lazy tab rendering.
