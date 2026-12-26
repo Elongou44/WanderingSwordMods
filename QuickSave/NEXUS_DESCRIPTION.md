@@ -13,7 +13,8 @@
 ### 功能
 - 手动存档位：`0.sav` ~ `29.sav`（30 个）；自动存档位：`30.sav` ~ `59.sav`（不触碰）
 - 策略：优先写入空的手动存档位；手动位全满后，只在「快速存档」生成的槽位中从游标循环覆盖
-- 保护规则：存档名不是「快速存档 MM-DD HH:MM」格式的非空命名存档（手动命名/特殊存档）永不覆盖；若没有可用快速存档位则本次跳过并记日志
+- **不会覆盖你自定义命名的存档**：存档名不是「快速存档 MM-DD HH:MM」格式的非空命名存档（手动命名/特殊存档）永不覆盖；自动存档位 `30.sav`~`59.sav` 同样永不触碰；若没有可用快速存档位则本次跳过并记日志
+- 建议仍定期手动备份存档
 - 防止误触发：战斗中、对话/菜单/过场状态、保存冷却 2 秒、PlayerController 未就绪时不会保存
 - 保存请求由游戏线程调用 `USaveManager:SaveSlot`；若上一次保存尚未落盘（返回 `false`），本次不会推进槽位游标
 - 不弹屏幕提示（避免 `ClientMessage` 崩溃）；只写日志
@@ -49,7 +50,8 @@ Press **F5** to quick save to the next manual save slot using the game's own `US
 ### Features
 - Manual save slots: `0.sav` – `29.sav` (30 slots); autosave slots: `30.sav` – `59.sav` (never touched)
 - Strategy: fills empty manual slots first; once all manual slots are full, it only cycles through slots created by QuickSave
-- Protection: non-empty named saves (manually named / special saves) whose name is not in the "快速存档 MM-DD HH:MM" format are never overwritten; if no quick-save slot is available, the save is skipped and logged
+- **Your custom-named saves are never overwritten**: only empty manual slots and slots created by QuickSave are written. Non-empty named saves (manually named / special saves) whose name is not in the "快速存档 MM-DD HH:MM" format are never touched, and autosave slots `30.sav`–`59.sav` are never touched; if no quick-save slot is available, the save is skipped and logged
+- Still recommended to keep your own periodic save backups
 - Safeguards: does nothing in combat, dialogue/menus/cutscenes, within the 2-second save cooldown, or while the PlayerController is not ready
 - The save request is issued on the game thread via `USaveManager:SaveSlot`; if the previous save has not finished writing (returns `false`), the slot cursor does not advance
 - No on-screen toast (avoids `ClientMessage` crashes); log only

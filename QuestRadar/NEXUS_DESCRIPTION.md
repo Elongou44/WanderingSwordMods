@@ -6,6 +6,12 @@
 
 **English:** A desktop overlay radar that shows which side quests are available or in progress on each map in Wandering Sword. It starts and exits with the game and is fully read-only — it never touches your save.
 
+## 已知限制与免责声明（请务必阅读）
+
+- 游戏内容量非常大，本 mod 的支线数据**无法做到 100% 准确、100% 覆盖**，它只是尽可能给你提示、帮你查漏补缺，不能保证每条支线 / 每个触发条件都显示正确，请以游戏内实际任务状态为准。
+- 本 mod 是我在游戏流程中途加入开发的，前期部分剧情没有测试到位，可能存在漏报、误报或显示不准确的情况。
+- 如果发现遗漏、误报或错误，欢迎留言反馈（带上支线名和截图更好），我会尽量在后续版本修正。
+
 ## 说明（中文）
 
 实时显示「哪些地图有哪些支线可以接 / 正在进行」的只读任务雷达 mod。
@@ -45,6 +51,12 @@
 - 本 mod 免费分享，禁止倒卖。如果你付费购买了本 mod，请立即申请退款并向平台举报。
 
 ---
+
+## Known Limitations & Disclaimer (Please Read)
+
+- The game has a huge amount of quest content. This mod's side quest data **cannot be 100% accurate or 100% complete** — it is only meant to give hints and help you spot what you might have missed. It does not guarantee that every quest or trigger condition is shown correctly. Please treat the in-game quest state as the source of truth.
+- This mod was developed partway through my own playthrough, so some earlier story content was not fully tested; there may be missed quests, false positives, or inaccurate entries.
+- If you find a missing quest, false positive, or error, please leave a comment (quest name + screenshot helps a lot) and I will try to fix it in future updates.
 
 ## Description (English)
 

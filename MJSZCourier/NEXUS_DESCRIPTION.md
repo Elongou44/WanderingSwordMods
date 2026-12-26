@@ -29,6 +29,11 @@
 - 已安装 UE4SS 4.x（测试环境 UE4SS v4.0.0）
 - 本 mod 需要 Lua 与 pak 两个文件同时安装，缺一不可
 
+### 重要提示（可能导致卡关 / 死档）
+- 本 mod 的驿站和门口镖夫属于**非正常流程的传送入口**，请把它当作正常游玩时的便利功能，**不要为了作弊、跳关而专门开启/使用**。
+- 通过传送提前进入名剑山庄或跳过原本的剧情步骤，可能导致任务状态错乱、剧情无法触发，严重时会出现卡关甚至死档。
+- **强烈建议在正常剧情抵达名剑山庄后再使用**，并在使用前手动备份存档；因跳过剧情使用造成的问题请自行承担风险。
+
 ### 注意事项
 - 本 mod 的 pak 覆盖了名剑山庄相关地图文件；与其他修改名剑山庄场景（`LV_MJSZ_S`）的 pak 可能冲突，请避免同时使用
 - 日志文件：`Binaries/Win64/ue4ss/Mods/MJSZCourier/mjsz_courier.log`
@@ -66,6 +71,11 @@ Adds a vanilla-style courier NPC at the gate of Mingjian Villa (名剑山庄) an
 - Wandering Sword (Steam PC), tested on game version 1.24.32
 - UE4SS 4.x installed (tested with UE4SS v4.0.0)
 - Both the Lua script and the pak file are required — the mod needs them installed together
+
+### Important Warning (Possible Quest Block / Dead Save)
+- The station entry and gate courier are a **non-vanilla teleport shortcut**. Treat them as a convenience for normal play — **do not enable/use them specifically for cheating or skipping story content**.
+- Teleporting into Mingjian Villa early, or skipping the original story steps, can break quest states, prevent cutscenes/quests from triggering, and in the worst case softlock (dead save) your playthrough.
+- **It is strongly recommended to use this only after reaching Mingjian Villa through normal story progression**, and to make a manual save backup before using it. Any issues caused by using it to skip story content are at your own risk.
 
 ### Notes
 - The pak replaces the Mingjian Villa map file; it may conflict with other paks that modify the same villa level (`LV_MJSZ_S`) — do not use them together
