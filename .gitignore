@@ -17,5 +17,3 @@ __pycache__/
 Thumbs.db
 .vscode/
 .idea/
-# Release packages
-dist/
