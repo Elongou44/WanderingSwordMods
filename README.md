@@ -56,6 +56,10 @@
 - `QuestRadarOverlay.exe` / `ChestRadarOverlay.exe`：悬浮窗程序（源码在对应 `source/`）
 - `TeamSkillsViewer/source/`：`team_skills.py` 等源码
 
+## 构建说明
+
+`QuestRadarOverlay.exe`、`ChestRadarOverlay.exe`、`TeamSkillsViewer.exe` 与 `TeamSkillsCLI.exe` 均为 PyInstaller 打包。完整依赖与构建命令见 [`BUILD.md`](BUILD.md)。
+
 ## 开源协议
 
 - 由 **elongou** 原创的代码以 MIT 协议开源（见根目录 `LICENSE`）。
